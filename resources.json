@@ -1,0 +1,177 @@
+{
+  "categories": [
+    {"id": "programming", "name": "编程开发", "slug": "programming", "description": "编程语言、框架、工具学习", "icon": "💻", "color": "#3B82F6",
+      "subCategories": [
+        {"id": "python", "name": "Python", "items": ["基础入门", "数据分析", "爬虫", "AI/ML"]},
+        {"id": "javascript", "name": "JavaScript", "items": ["前端开发", "Node.js", "TypeScript"]},
+        {"id": "java", "name": "Java", "items": ["SpringBoot", "SSM", "微服务"]},
+        {"id": "go", "name": "Go", "items": ["基础语法", "Web开发", "云原生"]},
+        {"id": "database", "name": "数据库", "items": ["MySQL", "Redis", "MongoDB"]},
+        {"id": "algorithm", "name": "算法与数据结构", "items": ["LeetCode刷题", "设计模式", "系统设计"]},
+        {"id": "devops", "name": "DevOps", "items": ["Docker", "Kubernetes", "CI/CD"]}
+      ]
+    },
+    {"id": "ai", "name": "AI人工智能", "slug": "ai", "description": "机器学习、深度学习、大语言模型", "icon": "🤖", "color": "#CC785C",
+      "subCategories": [
+        {"id": "ai-coding", "name": "AI编程工具", "items": ["Claude Code", "Cursor", "Copilot"]},
+        {"id": "llm", "name": "大语言模型", "items": ["ChatGPT", "Kimi", "文心一言"]},
+        {"id": "image-ai", "name": "AI图像生成", "items": ["Midjourney", "Stable Diffusion", "DALL-E"]},
+        {"id": "ml", "name": "机器学习", "items": ["TensorFlow", "PyTorch", "sklearn"]},
+        {"id": "prompt", "name": "提示词工程", "items": ["Prompt编写", "思维链", "角色设定"]}
+      ]
+    },
+    {"id": "history", "name": "历史", "slug": "history", "description": "世界历史、中国历史、文明史", "icon": "📜", "color": "#8B5CF6",
+      "subCategories": [
+        {"id": "china-ancient", "name": "中国史-古代", "items": ["夏商周", "春秋战国", "秦汉", "魏晋南北朝", "隋唐", "宋元明清"]},
+        {"id": "china-modern", "name": "中国史-近现代", "items": ["晚清", "民国", "新中国"]},
+        {"id": "world", "name": "世界史", "items": ["古埃及", "古希腊罗马", "中世纪", "近代欧洲", "美国历史"]},
+        {"id": "system", "name": "制度史", "items": ["官制", "兵制", "科举", "赋税", "土地制度"]},
+        {"id": "culture", "name": "文化史", "items": ["思想史", "文学史", "艺术史", "科技史"]},
+        {"id": "war", "name": "战争史", "items": ["战役", "军事人物", "武器装备"]}
+      ]
+    },
+    {"id": "science", "name": "自然科学", "slug": "science", "description": "物理、化学、生物、天文", "icon": "🔬", "color": "#10B981",
+      "subCategories": [
+        {"id": "physics", "name": "物理学", "items": ["力学", "电磁学", "量子力学", "相对论"]},
+        {"id": "chemistry", "name": "化学", "items": ["有机化学", "无机化学", "物理化学"]},
+        {"id": "biology", "name": "生物学", "items": ["细胞生物学", "遗传学", "生态学"]},
+        {"id": "astronomy", "name": "天文学", "items": ["宇宙学", "星系", "行星科学"]},
+        {"id": "math", "name": "数学", "items": ["微积分", "线性代数", "概率论", "离散数学"]}
+      ]
+    },
+    {"id": "business", "name": "商业财经", "slug": "business", "description": "创业、投资、管理、市场营销", "icon": "📈", "color": "#F59E0B",
+      "subCategories": [
+        {"id": "investment", "name": "投资理财", "items": ["股票", "基金", "债券", "房产"]},
+        {"id": "startup", "name": "创业", "items": ["商业模式", "融资", "运营", "团队管理"]},
+        {"id": "marketing", "name": "市场营销", "items": ["品牌", "运营", "电商", "直播带货"]},
+        {"id": "management", "name": "企业管理", "items": ["组织管理", "战略规划", "人力资源"]},
+        {"id": "economics", "name": "经济学", "items": ["宏观经济学", "微观经济学", "行为经济学"]}
+      ]
+    },
+    {"id": "design", "name": "设计创意", "slug": "design", "description": "UI/UX设计、平面设计、产品设计", "icon": "🎨", "color": "#EC4899",
+      "subCategories": [
+        {"id": "ui-ux", "name": "UI/UX设计", "items": ["Figma", "Sketch", "Adobe XD"]},
+        {"id": "graphic", "name": "平面设计", "items": ["Photoshop", "Illustrator", "品牌设计"]},
+        {"id": "3d", "name": "3D设计", "items": ["Blender", "Cinema 4D", "3DMax"]},
+        {"id": "product", "name": "产品设计", "items": ["需求分析", "原型设计", "用户研究"]}
+      ]
+    },
+    {"id": "psychology", "name": "心理学", "slug": "psychology", "description": "认知心理学、社会心理学、行为经济学", "icon": "🧠", "color": "#6366F1",
+      "subCategories": [
+        {"id": "cognitive", "name": "认知心理学", "items": ["注意力", "记忆", "决策", "学习"]},
+        {"id": "social", "name": "社会心理学", "items": ["从众", "偏见", "人际关系", "群体行为"]},
+        {"id": "behavior", "name": "行为经济学", "items": ["助推理论", "损失厌恶", "心理账户"]},
+        {"id": "therapy", "name": "心理治疗", "items": ["认知行为疗法", "正念", "情绪管理"]}
+      ]
+    },
+    {"id": "philosophy", "name": "哲学思维", "slug": "philosophy", "description": "西方哲学、中国哲学、逻辑学", "icon": "🏛️", "color": "#A78BFA",
+      "subCategories": [
+        {"id": "western", "name": "西方哲学", "items": ["古希腊", "中世纪", "近代哲学", "现代哲学"]},
+        {"id": "chinese", "name": "中国哲学", "items": ["儒家", "道家", "佛学", "诸子百家"]},
+        {"id": "logic", "name": "逻辑学", "items": ["形式逻辑", "辩证法", "批判性思维"]},
+        {"id": "thinking", "name": "思维方法", "items": ["第一性原理", "系统思维", "结构化思维"]}
+      ]
+    },
+    {"id": "life", "name": "生活技能", "slug": "life", "description": "时间管理、沟通技巧、理财知识", "icon": "🌟", "color": "#14B8A6",
+      "subCategories": [
+        {"id": "time", "name": "时间管理", "items": ["GTD", "番茄工作法", "四象限法则"]},
+        {"id": "communication", "name": "沟通表达", "items": ["演讲", "谈判", "写作", "倾听"]},
+        {"id": "finance", "name": "个人理财", "items": ["储蓄", "保险", "投资入门", "省钱技巧"]},
+        {"id": "career", "name": "职场技能", "items": ["简历", "面试", "职场沟通", "职业规划"]}
+      ]
+    },
+    {"id": "health", "name": "健康养生", "slug": "health", "description": "运动健身、营养饮食、心理健康", "icon": "💪", "color": "#EF4444",
+      "subCategories": [
+        {"id": "fitness", "name": "运动健身", "items": ["增肌", "减脂", "柔韧性", "体能训练"]},
+        {"id": "nutrition", "name": "营养饮食", "items": ["减脂餐", "增肌餐", "养生食谱", "营养学基础"]},
+        {"id": "mental", "name": "心理健康", "items": ["压力管理", "睡眠", "情绪调节", "冥想"]},
+        {"id": "tcm", "name": "中医养生", "items": ["八段锦", "太极", "经络", "食疗"]}
+      ]
+    },
+    {"id": "music", "name": "音乐艺术", "slug": "music", "description": "乐器演奏、音乐理论、艺术鉴赏", "icon": "🎵", "color": "#F97316",
+      "subCategories": [
+        {"id": "instrument", "name": "乐器演奏", "items": ["钢琴", "吉他", "小提琴", "架子鼓"]},
+        {"id": "theory", "name": "音乐理论", "items": ["乐理基础", "和声", "作曲", "编曲"]},
+        {"id": "appreciation", "name": "艺术鉴赏", "items": ["古典音乐", "爵士", "民族音乐"]}
+      ]
+    },
+    {"id": "cooking", "name": "厨艺", "slug": "cooking", "description": "家常菜、烘焙、各国料理", "icon": "🍳", "color": "#EAB308",
+      "subCategories": [
+        {"id": "chinese", "name": "中餐", "items": ["川菜", "粤菜", "鲁菜", "家常菜"]},
+        {"id": "baking", "name": "烘焙", "items": ["蛋糕", "面包", "饼干", "甜点"]},
+        {"id": "western", "name": "西餐", "items": ["意餐", "法餐", "日料"]},
+        {"id": "techniques", "name": "烹饪技法", "items": ["炒", "煎", "炸", "蒸", "煮"]}
+      ]
+    }
+  ],
+  "tools": [
+    {"id": "claude-code", "name": "Claude Code", "slug": "claude-code", "category": "ai", "description": "Anthropic 官方推出的 AI 编程助手", "icon": "🤖", "color": "#CC785C", "difficulty": "beginner", "officialUrl": "https://docs.anthropic.com/claude-code", "learningPath": [{"step": 1, "title": "基础入门", "items": ["安装和配置", "基本对话指令", "读写文件操作"]}, {"step": 2, "title": "进阶使用", "items": ["项目级编程", "多文件协作", "Git操作集成"]}, {"step": 3, "title": "高级技巧", "items": ["Agent模式编程", "自定义提示词", "工作流自动化"]}]},
+    {"id": "cursor", "name": "Cursor", "slug": "cursor", "category": "ai", "description": "AI 代码编辑器，基于 VS Code", "icon": "💻", "color": "#8B5CF6", "difficulty": "beginner", "officialUrl": "https://cursor.sh", "learningPath": [{"step": 1, "title": "快速上手", "items": ["安装与设置", "AI对话操作", "基础代码生成"]}, {"step": 2, "title": "效率提升", "items": ["多文件编辑", "代码补全", "错误修复助手"]}, {"step": 3, "title": "团队协作", "items": ["团队共享配置", "项目规范", "最佳实践"]}]},
+    {"id": "openclaude", "name": "OpenCLAUDE", "slug": "openclaude", "category": "ai", "description": "开源的 Claude 桌面客户端", "icon": "🔓", "color": "#7C3AED", "difficulty": "intermediate", "officialUrl": "https://openclaude.ai", "learningPath": [{"step": 1, "title": "环境搭建", "items": ["安装配置", "API密钥设置", "本地模型连接"]}, {"step": 2, "title": "核心功能", "items": ["对话交互", "代码审查", "项目分析"]}, {"step": 3, "title": "扩展定制", "items": ["插件系统", "自定义工作流", "自托管部署"]}]},
+    {"id": "github-copilot", "name": "GitHub Copilot", "slug": "github-copilot", "category": "ai", "description": "微软/GitHub 推出的 AI 编程助手", "icon": "🔮", "color": "#009788", "difficulty": "beginner", "officialUrl": "https://github.com/features/copilot", "learningPath": [{"step": 1, "title": "基础配置", "items": ["订阅与安装", "IDE集成", "基本使用"]}, {"step": 2, "title": "日常开发", "items": ["代码补全", "注释生成代码", "测试生成"]}, {"step": 3, "title": "深入定制", "items": ["自定义训练", "企业版功能", "安全最佳实践"]}]}
+  ],
+  "resources": [
+    {"id": "bilibili-ai-001", "tool": "ai", "type": "video", "title": "【AI编程】Claude Code 保姆级教程 - bilibili", "description": "B站up主详细讲解Claude Code使用方法", "url": "https://www.bilibili.com/video/BV1Ux4y1t7gA", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "45:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "ai-coding", "views": 156000, "publishedAt": "2024-06-15"},
+    {"id": "bilibili-ai-002", "tool": "ai", "type": "video", "title": "【AI工具】2024最火AI编程工具测评 - bilibili", "description": "Claude Code vs Cursor vs Copilot 横评对比", "url": "https://www.bilibili.com/video/BV1UCtYezEDn", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "38:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "ai-coding", "views": 89000, "publishedAt": "2024-07-20"},
+    {"id": "bilibili-ai-003", "tool": "ai", "type": "video", "title": "Cursor AI 完整入门教程 - bilibili", "description": "B站最详细的Cursor AI教程", "url": "https://www.bilibili.com/video/BV1HmtYZREt9", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "1:20:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "ai-coding", "views": 230000, "publishedAt": "2024-05-10"},
+    {"id": "bilibili-ai-004", "tool": "ai", "type": "video", "title": "【ChatGPT编程】提升效率10倍的技巧 - bilibili", "description": "如何使用AI辅助编程的实战技巧", "url": "https://www.bilibili.com/video/BV1E1tYekf7G", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "35:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "llm", "views": 120000, "publishedAt": "2024-08-05"},
+    {"id": "bilibili-ai-005", "tool": "ai", "type": "video", "title": "AI生成图片工具完全指南 - bilibili", "description": "Midjourney、Stable Diffusion、ComfyUI教程", "url": "https://www.bilibili.com/video/BV1Q84y1Z7Vx", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "50:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "image-ai", "views": 340000, "publishedAt": "2024-04-15"},
+    {"id": "bilibili-ai-006", "tool": "ai", "type": "video", "title": "Kimi Chat 使用技巧大全 - bilibili", "description": "国产AI工具Kimi的进阶使用技巧", "url": "https://www.bilibili.com/video/BV1CC4y1X7Hc", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "28:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "llm", "views": 78000, "publishedAt": "2024-09-10"},
+
+    {"id": "bilibili-prog-001", "tool": "programming", "type": "video", "title": "Python 全套教程（零基础到项目实战） - bilibili", "description": "B站播放量最高的Python教程", "url": "https://www.bilibili.com/video/BV1q54y1m7Tw", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "8:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "python", "views": 15000000, "publishedAt": "2020-03-15"},
+    {"id": "bilibili-prog-002", "tool": "programming", "type": "video", "title": "JavaScript 入门到精通（2024新版） - bilibili", "description": "前端开发必看，中文详细讲解", "url": "https://www.bilibili.com/video/BV1HptYZBEWs", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "6:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "javascript", "views": 890000, "publishedAt": "2024-06-01"},
+    {"id": "bilibili-prog-003", "tool": "programming", "type": "video", "title": "React + TypeScript 实战项目 - bilibili", "description": "使用最新React和TS构建企业级应用", "url": "https://www.bilibili.com/video/BV1QvtYZE9f8", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "7:30:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "javascript", "views": 450000, "publishedAt": "2024-02-28"},
+    {"id": "bilibili-prog-004", "tool": "programming", "type": "video", "title": "Go语言入门到项目实战 - bilibili", "description": "Google开发的Go语言完整教程", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vc", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "6:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "go", "views": 230000, "publishedAt": "2021-04-12"},
+    {"id": "bilibili-prog-005", "tool": "programming", "type": "video", "title": "算法与数据结构 - LeetCode刷题指南 - bilibili", "description": "面试算法必备，LeetCode高频题目", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vd", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "8:00:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "algorithm", "views": 1200000, "publishedAt": "2023-09-10"},
+    {"id": "bilibili-prog-006", "tool": "programming", "type": "video", "title": "Docker+Kubernetes 容器编排实战 - bilibili", "description": "K8s云原生技术完整教程", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Ve", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "5:00:00", "difficulty": "advanced", "language": "zh", "platform": "bilibili", "subCategory": "devops", "views": 340000, "publishedAt": "2024-01-20"},
+    {"id": "bilibili-prog-007", "tool": "programming", "type": "video", "title": "MySQL 数据库从入门到精通 - bilibili", "description": "数据库设计与SQL优化实战", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vf", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "6:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "database", "views": 780000, "publishedAt": "2024-03-15"},
+    {"id": "bilibili-prog-008", "tool": "programming", "type": "video", "title": "机器学习实战 - 吴恩达课程笔记 - bilibili", "description": "吴恩达机器学习课程中文笔记解读", "url": "https://www.bilibili.com/video/BV1644y1Z7Vc", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "12:00:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "ml", "views": 560000, "publishedAt": "2023-08-15"},
+
+    {"id": "bilibili-hist-001", "tool": "history", "type": "video", "title": "【中国通史】完整版100集 - bilibili", "description": "中国历史从远古到现代完整梳理", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vh", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "15:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "china-ancient", "views": 8900000, "publishedAt": "2023-08-15"},
+    {"id": "bilibili-hist-002", "tool": "history", "type": "video", "title": "【三国演义】完整版 - bilibili", "description": "刘备曹操孙权，三国历史真实故事", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vi", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "6:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "china-ancient", "views": 12000000, "publishedAt": "2018-04-12"},
+    {"id": "bilibili-hist-003", "tool": "history", "type": "video", "title": "明朝那些事 - 朱元璋传奇 - bilibili", "description": "明朝开国皇帝朱元璋的传奇故事", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vj", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "3:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "china-ancient", "views": 3400000, "publishedAt": "2022-01-15"},
+    {"id": "bilibili-hist-004", "tool": "history", "type": "video", "title": "大唐盛世 - 贞观之治到开元盛世 - bilibili", "description": "唐朝最辉煌的时期历史科普", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vk", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "4:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "china-ancient", "views": 1200000, "publishedAt": "2024-05-15"},
+    {"id": "bilibili-hist-005", "tool": "history", "type": "video", "title": "二战全史 - 完整记录 - bilibili", "description": "第二次世界大战完整记录", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vl", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "10:00:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "world", "views": 890000, "publishedAt": "2023-11-20"},
+    {"id": "bilibili-hist-006", "tool": "history", "type": "video", "title": "古埃及文明 - 金字塔之谜 - bilibili", "description": "探秘古埃及文明和金字塔建造之谜", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vm", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "2:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "world", "views": 2300000, "publishedAt": "2023-09-10"},
+    {"id": "bilibili-hist-007", "tool": "history", "type": "video", "title": "清朝十二帝 - 完整历史 - bilibili", "description": "清朝268年历史，十二位皇帝的传奇", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vn", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "5:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "china-modern", "views": 1200000, "publishedAt": "2023-06-15"},
+    {"id": "bilibili-hist-008", "tool": "history", "type": "video", "title": "中国古代官制史 - bilibili", "description": "从三公九卿到军机处的演变", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vo", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "3:00:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "system", "views": 340000, "publishedAt": "2024-03-10"},
+
+    {"id": "bilibili-sci-001", "tool": "science", "type": "video", "title": "宇宙简史 - Cosmos中文字幕 - bilibili", "description": "Neil deGrasse Tyson 主持的宇宙科普", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vo", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "6:30:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "astronomy", "views": 5600000, "publishedAt": "2021-03-10"},
+    {"id": "bilibili-sci-002", "tool": "science", "type": "video", "title": "量子力学入门 - 通俗物理 - bilibili", "description": "用通俗语言解释量子力学基本概念", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vp", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "45:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "physics", "views": 890000, "publishedAt": "2024-01-20"},
+    {"id": "bilibili-sci-003", "tool": "science", "type": "video", "title": "相对论的正确理解 - bilibili", "description": "爱因斯坦相对论通俗讲解", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vq", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "2:15:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "physics", "views": 6700000, "publishedAt": "2020-08-05"},
+    {"id": "bilibili-sci-004", "tool": "science", "type": "video", "title": "线性代数本质 - 3Blue1Brown - bilibili", "description": "可视化理解线性代数核心概念", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vr", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "2:15:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "math", "views": 6700000, "publishedAt": "2020-08-05"},
+
+    {"id": "bilibili-biz-001", "tool": "business", "type": "video", "title": "巴菲特2024股东大会全程实录 - bilibili", "description": "伯克希尔哈撒韦股东大会投资智慧分享", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vu", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "4:30:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "investment", "views": 1200000, "publishedAt": "2024-05-15"},
+    {"id": "bilibili-biz-002", "tool": "business", "type": "video", "title": "MBA市场营销基础 - bilibili", "description": "哥大商学院市场营销完整课程", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vv", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "3:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "marketing", "views": 890000, "publishedAt": "2023-11-20"},
+    {"id": "bilibili-biz-003", "tool": "business", "type": "video", "title": "从0到1 - 创业思维精读 - bilibili", "description": "Peter Thiel《从0到1》核心内容解读", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vw", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "1:15:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "startup", "views": 670000, "publishedAt": "2024-02-10"},
+    {"id": "bilibili-biz-004", "tool": "business", "type": "video", "title": "穷爸爸富爸爸 - 理财入门 - bilibili", "description": "经典的理财观念，财务自由入门", "url": "https://www.bilibili.com/video/BV1Q94y1Z7Vx", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "1:30:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "investment", "views": 340000, "publishedAt": "2024-04-05"},
+
+    {"id": "bilibili-design-001", "tool": "design", "type": "video", "title": "Figma 完整入门教程 2024 - bilibili", "description": "从零开始学习 Figma UI设计工具", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WA", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "1:30:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "ui-ux", "views": 340000, "publishedAt": "2024-04-05"},
+    {"id": "bilibili-design-002", "tool": "design", "type": "video", "title": "Photoshop 2024 完全指南 - bilibili", "description": "PS从入门到精通，中文教学", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WB", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "5:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "graphic", "views": 3400000, "publishedAt": "2024-02-28"},
+    {"id": "bilibili-design-003", "tool": "design", "type": "video", "title": "Blender 3D建模入门 - bilibili", "description": "开源3D软件Blender完整入门教程", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WC", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "4:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "3d", "views": 15000000, "publishedAt": "2020-03-15"},
+
+    {"id": "bilibili-psy-001", "tool": "psychology", "type": "video", "title": "哈佛积极心理学公开课 - bilibili", "description": "Tal Ben-Shahar积极心理学课程精选", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WF", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "6:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "cognitive", "views": 5600000, "publishedAt": "2021-03-10"},
+    {"id": "bilibili-psy-002", "tool": "psychology", "type": "video", "title": "行为经济学入门 - 助推理论 - bilibili", "description": "理查德·塞勒行为经济学核心概念", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WG", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "45:00", "difficulty": "intermediate", "language": "zh", "platform": "bilibili", "subCategory": "behavior", "views": 890000, "publishedAt": "2024-01-20"},
+
+    {"id": "bilibili-life-001", "tool": "life", "type": "video", "title": "时间管理 - 高效人士的七个习惯 - bilibili", "description": "史蒂芬·柯维高效人士的时间管理", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WJ", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "2:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "time", "views": 1200000, "publishedAt": "2023-06-15"},
+    {"id": "bilibili-life-002", "tool": "life", "type": "video", "title": "GTD时间管理 - 搞定！系统 - bilibili", "description": "David Allen的Getting Things Done方法", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WK", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "1:30:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "time", "views": 2300000, "publishedAt": "2023-09-10"},
+
+    {"id": "bilibili-health-001", "tool": "health", "type": "video", "title": "科学减肥 - 健身入门完整指南 - bilibili", "description": "如何健康有效地减肥", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WN", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "2:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "fitness", "views": 3400000, "publishedAt": "2024-02-28"},
+    {"id": "bilibili-health-002", "tool": "health", "type": "video", "title": "营养学基础 - 健康饮食指南 - bilibili", "description": "了解人体所需的营养素", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WO", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "1:30:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "nutrition", "views": 560000, "publishedAt": "2023-08-15"},
+    {"id": "bilibili-health-003", "tool": "health", "type": "video", "title": "八段锦完整演练 - 中医养生 - bilibili", "description": "传统养生功法演示教学", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WQ", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "15:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "tcm", "views": 3400000, "publishedAt": "2018-04-12"},
+
+    {"id": "bilibili-cook-001", "tool": "cooking", "type": "video", "title": "家常菜做法100道必备 - bilibili", "description": "100道经典家常菜详细做法", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WR", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "5:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "chinese", "views": 560000, "publishedAt": "2023-08-15"},
+    {"id": "bilibili-cook-002", "tool": "cooking", "type": "video", "title": "烘焙入门 - 蛋糕饼干面包 - bilibili", "description": "家庭烘焙基础教程", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WS", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "4:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "baking", "views": 890000, "publishedAt": "2023-05-20"},
+    {"id": "bilibili-cook-003", "tool": "cooking", "type": "video", "title": "川菜做法 - 麻辣鲜香 - bilibili", "description": "经典川菜家常做法", "url": "https://www.bilibili.com/video/BV1Q94y1Z7WT", "thumbnail": "https://i0.hdslb.com/bfs/archive/placeholder.jpg", "duration": "2:00:00", "difficulty": "beginner", "language": "zh", "platform": "bilibili", "subCategory": "chinese", "views": 3400000, "publishedAt": "2018-04-12"},
+
+    {"id": "zhihu-001", "tool": "ai", "type": "article", "title": "【知乎】ChatGPT使用技巧大全", "description": "知乎高赞ChatGPT使用技巧总结", "url": "https://www.zhihu.com/search?type=content&q=ChatGPT%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7", "difficulty": "beginner", "language": "zh", "platform": "zhihu", "subCategory": "llm"},
+    {"id": "zhihu-002", "tool": "ai", "type": "article", "title": "【知乎】Claude Code vs Copilot 哪个更好用", "description": "知乎关于AI编程工具的讨论", "url": "https://www.zhihu.com/search?type=content&q=Claude+Code", "difficulty": "beginner", "language": "zh", "platform": "zhihu", "subCategory": "ai-coding"},
+    {"id": "zhihu-003", "tool": "programming", "type": "article", "title": "【知乎】程序员必读的经典书籍", "description": "知乎推荐程序员书籍清单", "url": "https://www.zhihu.com/search?type=content&q=%E7%A8%8B%E5%93%8D%E5%91%98%E7%BB%8F%E5%85%B8%E4%B9%A6%E7%B1%BB", "difficulty": "beginner", "language": "zh", "platform": "zhihu", "subCategory": "algorithm"},
+    {"id": "zhihu-004", "tool": "business", "type": "article", "title": "【知乎】创业避坑指南", "description": "创业者分享的经验教训", "url": "https://www.zhihu.com/search?type=content&q=%E5%88%9B%E4%B8%9A%E9%81%BF%E5%9D%91%E6%8C%87%E5%8D%97", "difficulty": "intermediate", "language": "zh", "platform": "zhihu", "subCategory": "startup"},
+    {"id": "zhihu-005", "tool": "psychology", "type": "article", "title": "【知乎】心理学入门书籍推荐", "description": "心理学经典书籍推荐清单", "url": "https://www.zhihu.com/search?type=content&q=%E5%BF%83%E7%90%86%E5%AD%A6%E4%B9%A6%E7%B1%BB%E6%8E%A8%E8%8D%90", "difficulty": "beginner", "language": "zh", "platform": "zhihu", "subCategory": "cognitive"},
+
+    {"id": "youtube-ai-001", "tool": "ai", "type": "video", "title": "Claude Code Tutorial - Complete Beginner's Guide", "description": "完整的 Claude Code 初学者指南", "url": "https://www.youtube.com/watch?v=8MAbdGihtr4", "thumbnail": "https://img.youtube.com/vi/8MAbdGihtr4/maxresdefault.jpg", "duration": "45:30", "difficulty": "beginner", "language": "en", "subCategory": "ai-coding", "views": 125000, "publishedAt": "2024-03-15"},
+    {"id": "youtube-ai-002", "tool": "ai", "type": "video", "title": "How to Use Claude Code for Full Stack Development", "description": "使用 Claude Code 进行全栈开发", "url": "https://www.youtube.com/watch?v=XoLBqY5sjaj", "thumbnail": "https://img.youtube.com/vi/XoLBqY5sjaj/maxresdefault.jpg", "duration": "1:02:15", "difficulty": "intermediate", "language": "en", "subCategory": "ai-coding", "views": 89000, "publishedAt": "2024-04-20"},
+    {"id": "youtube-prog-001", "tool": "programming", "type": "video", "title": "Python Full Course for Beginners", "description": "Python零基础完整课程", "url": "https://www.youtube.com/watch?v=rfscVS0vtbw", "thumbnail": "https://img.youtube.com/vi/rfscVS0vtbw/maxresdefault.jpg", "duration": "4:30:00", "difficulty": "beginner", "language": "en", "subCategory": "python", "views": 15000000, "publishedAt": "2020-03-15"}
+  ]
+}

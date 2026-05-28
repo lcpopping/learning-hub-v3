@@ -1,17 +1,17 @@
-const CACHE_NAME = 'learning-hub-v2';
+const CACHE_NAME = 'learning-hub-v3';
 const STATIC_ASSETS = [
   '/',
   '/manifest.json',
   '/icon.svg',
-  '/icons/icon-192.png',
-  '/icons/icon-512.png'
 ];
 
 // Install event - cache static assets
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(STATIC_ASSETS);
+      return cache.addAll(STATIC_ASSETS).catch(err => {
+        console.warn('Cache addAll failed:', err);
+      });
     })
   );
   self.skipWaiting();
@@ -26,6 +26,8 @@ self.addEventListener('activate', (event) => {
           .filter((name) => name !== CACHE_NAME)
           .map((name) => caches.delete(name))
       );
+    }).catch(err => {
+      console.warn('Cache cleanup failed:', err);
     })
   );
   self.clients.claim();
@@ -36,13 +38,13 @@ self.addEventListener('fetch', (event) => {
   // Skip non-GET requests
   if (event.request.method !== 'GET') return;
 
-  // Skip cross-origin requests except for fonts and CDN
   const url = new URL(event.request.url);
+
+  // Skip cross-origin requests except for fonts and CDN
   if (url.origin !== location.origin &&
       !url.hostname.includes('fonts.googleapis.com') &&
       !url.hostname.includes('fonts.gstatic.com') &&
-      !url.hostname.includes('img.youtube.com') &&
-      !url.hostname.includes('hdslb.com')) {
+      !url.hostname.includes('googleapis.com')) {
     return;
   }
 
@@ -53,7 +55,7 @@ self.addEventListener('fetch', (event) => {
         if (response.ok) {
           const clone = response.clone();
           caches.open(CACHE_NAME).then((cache) => {
-            cache.put(event.request, clone);
+            cache.put(event.request, clone).catch(() => {});
           });
         }
         return response;
@@ -61,29 +63,8 @@ self.addEventListener('fetch', (event) => {
       .catch(() => {
         // Fallback to cache
         return caches.match(event.request).then((cached) => {
-          return cached || caches.match('/');
+          return cached || caches.match('/').catch(() => null);
         });
       })
   );
-});
-
-// Handle push notifications (future)
-self.addEventListener('push', (event) => {
-  if (event.data) {
-    const data = event.data.json();
-    self.registration.showNotification(data.title, {
-      body: data.body,
-      icon: '/icons/icon-192.png',
-      badge: '/icons/icon-72.png',
-      data: data.url
-    });
-  }
-});
-
-// Handle notification click
-self.addEventListener('notificationclick', (event) => {
-  event.notification.close();
-  if (event.notification.data) {
-    event.waitUntil(clients.openWindow(event.notification.data));
-  }
 });
